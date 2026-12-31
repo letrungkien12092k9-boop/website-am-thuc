@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+    *{
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+    .container{
+        margin: auto;
+        width: 1200px;
+    }
+    .container>header {
+      background-color: #70483A;
+      height: 100px;
+      position: relative;
+    }
+    .container > header>.action {
+       right: 10px;
+       top: 40px;
+        position: absolute;
+    }
+    .container > nav{
+    background-color: #080808;
+    height: 60px;
+    }
+
+    .container > nav > ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    }
+
+    .container > nav > ul > li{
+    list-style: none;
+    }
+
+    .container > nav > ul > li > a{
+    line-height: 1.5cm;
+    text-decoration: none;
+    }
+    .footer{
+        margin: auto;
+        width: 1200px;
+        background-color: #080808;
+    }
+    .footer>p{
+        font-weight: bold;
+        text-align: center;
+    }
+    main > section > .listproduct > #data
+    {
+        display: grid;
+        grid-template-columns: auto auto auto auto;
+        grid-template-rows: 420px;
+        gap: 20px;
+        text-align: center;
+    }
+    main > section > .listproduct > #data > .product
+    {
+        background-color: #bea96e;
+        border-radius: 30px;
+        border: 2px solid black;
+    }
+    
+</style>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <img src="logo2.jpg" alt="" width="100px" height="100px">
+            </div>
+            <div class="action">
+                Đăng nhập | Đăng kí
+            </div>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="http://">TRANG CHỦ</a></li>
+                <li><a href="http://">SẢN PHẨM BÁN CHẠY</a></li>
+                <li><a href="http://">SẢN PHẨM GIÁ TỐT</a></li>
+                <li><a href="http://">SẢN PHẨM GIÁ RẺ</a></li>
+            </ul>
+        </nav>
+        <main>
+            <section>
+                <div class="listproduct">
+                    <h2 align="center">SẢN PHẨM BÁN CHẠY</h2>
+                    <div id="data">
+                        <div class="product">
+                            <p><h4>1.AMBRE LEVANT</h4><img src="3.jpg" width="200" height="200"><div>9.999.999vnđ</div></p>
+                        </div>
+                        <div class="product">
+                            <p><h4>2.OMBRE NOMADE</h4><img src="4.webp" width="200" height="200"><div>8.888.888vnđ</div></p>
+                        </div>
+                        <div class="product">
+                            <p><h4>3.NUIT DE FEU</h4><img src="5.jpg" width="200" height="200"><div>7.777.777vnđ</div></p>
+                        </div>
+                        <div class="product">
+                            <p><h4>4.LES SABLES ROSES</h4><img src="6.webp" width="200" height="200"><div>6.666.666vnđ</div></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="listproduct">
+                    <h2 align="center">SẢN PHẨM NỔI BẬT</h2>
+                    <div id="data">
+                        <div class="product">
+                            <p><h4>1.AMBRE LEVANT</h4><img src="3.jpg" width="200" height="200"><div>9.999.999vnđ</div></p>
+                        </div>
+                        <div class="product">
+                            <p><h4>2.OMBRE NOMADE</h4><img src="4.webp" width="200" height="200"><div>8.888.888vnđ</div></p>
+                        </div>
+                        <div class="product">
+                            <p><h4>3.NUIT DE FEU</h4><img src="5.jpg" width="200" height="200"><div>7.777.777vnđ</div></p>
+                        </div>
+                        <div class="product">
+                            <p><h4>4.LES SABLES ROSES</h4><img src="6.webp" width="200" height="200"><div>6.666.666vnđ</div></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="listproduct">
+                    <h2 align="center">TIN TỨC</h2>
+                    <div id="data">
+                        <div class="product">
+                            <p><img src="image_253f0a0f.jpg" width="380" height="380"><br>1.FLEUR DU DÉSERT<br></p>
+                        </div>
+                        <div class="product">
+                            <p><img src="download.jpg" width="380" height="380"><br>2.NUIT DE FEU<br></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="listproduct">
+                <h2 align="center">KHUYẾN MÃI</h2>
+                <div id="data">
+                    <div class="product">
+                        <p><img src="sale.jpg" width="380" height="380"><br>1.PUR OUD<br><div>1.999.999vnđ</div></p>
+                    </div>
+                </div>
+            </div>
+            </section>
+        </main>
+        <footer>
+            <p>email:louisvuitton@gmail.com</p>
+        </footer>
+    </div>
+</body>
+</html>
