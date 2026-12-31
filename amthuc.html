@@ -1,0 +1,357 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khám Phá Ẩm Thực Việt Nam</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fffaf2;
+    color: #333;
+}
+
+header {
+    background: #8b1e1e;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+.hero {
+    min-height: 430px;
+    background:
+    linear-gradient(#0007,#0007),
+    url("https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1400")
+    center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #e6a23c;
+    padding: 13px 25px;
+    border-radius: 25px;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #b87515;
+}
+
+section {
+    padding: 55px 8%;
+}
+
+.section-title {
+    text-align: center;
+    color: #8b1e1e;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.food-list {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.food-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #0002;
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-7px);
+}
+
+.food-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.food-info {
+    padding: 20px;
+}
+
+.food-info h3 {
+    color: #8b1e1e;
+    margin-bottom: 10px;
+}
+
+.food-info p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.food-info button {
+    background: #8b1e1e;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.food-info button:hover {
+    background: #bd3333;
+}
+
+.regions {
+    background: #f5e5cd;
+}
+
+.region-list {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    text-align: center;
+}
+
+.region {
+    background: white;
+    padding: 30px 15px;
+    border-radius: 12px;
+}
+
+.region h3 {
+    color: #8b1e1e;
+    margin-bottom: 12px;
+}
+
+.about {
+    text-align: center;
+    line-height: 1.9;
+    max-width: 850px;
+    margin: auto;
+}
+
+footer {
+    background: #681515;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 2;
+}
+
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🍜 ẨM THỰC VIỆT</div>
+
+    <nav>
+        <a href="#home">Trang chủ</a>
+        <a href="#food">Món ăn</a>
+        <a href="#region">Ba miền</a>
+        <a href="#about">Giới thiệu</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div>
+        <h1>Hương Vị Việt Nam</h1>
+        <p>
+            Khám phá tinh hoa ẩm thực và văn hóa
+            truyền thống Việt Nam.
+        </p>
+        <a href="#food" class="btn">Khám phá ngay</a>
+    </div>
+</div>
+
+<section id="food">
+    <h2 class="section-title">
+        🍲 Món Ăn Nổi Tiếng Việt Nam
+    </h2>
+
+    <div class="food-list">
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=600">
+            <div class="food-info">
+                <h3>Phở bò</h3>
+                <p>
+                    Món ăn nổi tiếng với nước dùng
+                    thơm ngon và bánh phở mềm.
+                </p>
+                <button onclick="showFood('Phở bò')">
+                    Tìm hiểu
+                </button>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600">
+            <div class="food-info">
+                <h3>Bánh mì</h3>
+                <p>
+                    Món ăn đường phố hấp dẫn với
+                    lớp vỏ giòn và nhân đa dạng.
+                </p>
+                <button onclick="showFood('Bánh mì')">
+                    Tìm hiểu
+                </button>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600">
+            <div class="food-info">
+                <h3>Gỏi cuốn</h3>
+                <p>
+                    Món ăn thanh mát kết hợp rau
+                    sống, tôm, thịt và bánh tráng.
+                </p>
+                <button onclick="showFood('Gỏi cuốn')">
+                    Tìm hiểu
+                </button>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?w=600">
+            <div class="food-info">
+                <h3>Bún bò Huế</h3>
+                <p>
+                    Đặc sản xứ Huế với hương vị
+                    đậm đà và nước dùng đặc trưng.
+                </p>
+                <button onclick="showFood('Bún bò Huế')">
+                    Tìm hiểu
+                </button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="regions" id="region">
+    <h2 class="section-title">
+        🗺️ Ẩm Thực Ba Miền
+    </h2>
+
+    <div class="region-list">
+
+        <div class="region">
+            <h3>🌸 Miền Bắc</h3>
+            <p>Phở Hà Nội, bún chả, chả cá.</p>
+        </div>
+
+        <div class="region">
+            <h3>🌶️ Miền Trung</h3>
+            <p>Bún bò Huế, mì Quảng, cao lầu.</p>
+        </div>
+
+        <div class="region">
+            <h3>🌴 Miền Nam</h3>
+            <p>Hủ tiếu, bánh xèo, lẩu mắm.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">
+        ❤️ Về Ẩm Thực Việt Nam
+    </h2>
+
+    <div class="about">
+        <p>
+            Việt Nam là đất nước có nền ẩm thực phong phú
+            và đa dạng. Mỗi món ăn đều mang trong mình
+            hương vị riêng và nét văn hóa đặc trưng
+            của từng vùng miền.
+        </p>
+
+        <p>
+            Từ những món ăn dân dã đến các đặc sản nổi tiếng,
+            ẩm thực Việt Nam luôn mang đến những trải nghiệm
+            tuyệt vời cho người thưởng thức.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <h3>🍜 KHÁM PHÁ ẨM THỰC VIỆT NAM 🇻🇳</h3>
+    <p>Giữ gìn và phát huy nét đẹp văn hóa ẩm thực dân tộc.</p>
+    <p>© 2026 - Website Ẩm Thực Việt Nam</p>
+</footer>
+
+<script>
+function showFood(name) {
+    alert(
+        "Bạn đang khám phá món " + name +
+        "! Chúc bạn có trải nghiệm thú vị."
+    );
+}
+</script>
+
+</body>
+</html>
